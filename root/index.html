@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project Home</title>
+  <meta name="description" content="Curated assets and docs — ready for contributors and reviewers." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa6b2; --accent:#60c8a9; --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:linear-gradient(180deg,#071025 0%, var(--bg) 100%);
+      color:#e6eef3; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      display:flex; align-items:center; justify-content:center; padding:48px;
+    }
+    .container{
+      width:100%; max-width:980px; background:linear-gradient(180deg,var(--card), #071029);
+      border-radius:14px; padding:34px; box-shadow: 0 10px 30px rgba(2,6,23,.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    header{display:flex; align-items:center; gap:18px; margin-bottom:8px}
+    .logo{
+      width:56px; height:56px; border-radius:10px; background:linear-gradient(135deg,#1e293b,#0f1724);
+      display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--accent);
+      box-shadow:0 6px 18px rgba(12,20,30,.5);
+      font-size:20px;
+    }
+    h1{margin:0; font-size:20px}
+    p.lead{margin:8px 0 20px; color:var(--muted)}
+    .grid{display:grid; grid-template-columns:1fr 320px; gap:20px}
+    .card{background:var(--glass); padding:18px; border-radius:10px; border:1px solid rgba(255,255,255,0.02)}
+    .actions{display:flex; flex-direction:column; gap:10px}
+    a.btn{
+      display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#071029;
+      background:var(--accent); padding:10px 14px; border-radius:8px; font-weight:600;
+      box-shadow:0 6px 18px rgba(96,200,169,.12)
+    }
+    a.ghost{background:transparent; color:var(--accent); border:1px solid rgba(96,200,169,0.12); padding:8px 12px}
+    ul{margin:0; padding-left:18px; color:var(--muted)}
+    .meta{font-size:13px; color:var(--muted)}
+    footer{margin-top:18px; text-align:right; color:var(--muted); font-size:13px}
+    @media (max-width:880px){ .grid{grid-template-columns:1fr; } footer{text-align:left} }
+  </style>
+</head>
+<body>
+  <main class="container" role="main" aria-labelledby="title">
+    <header>
+      <div class="logo" aria-hidden="true">PRJ</div>
+      <div>
+        <h1 id="title">Project Home</h1>
+        <p class="lead">Curated assets and documentation — organized for contributors, reviewers, and maintainers.</p>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Overview and actions">
+      <div class="card" aria-labelledby="overview">
+        <h2 id="overview" style="margin-top:0">Overview</h2>
+        <p class="meta">This repository contains the project's core assets, examples, and contribution guidelines. Use the links on the right to get started quickly.</p>
+
+        <h3 style="margin-bottom:6px">Quick start</h3>
+        <ul>
+          <li>Read the <strong>Contributing</strong> guide for style and workflow expectations.</li>
+          <li>Create a feature branch, add your changes, and open a pull request for review.</li>
+          <li>Follow automated checks and address any review feedback before merging.</li>
+        </ul>
+
+        <h3 style="margin-top:14px">Structure</h3>
+        <ul>
+          <li>assets/ — images, icons, and media</li>
+          <li>docs/ — detailed documentation and examples</li>
+          <li>src/ — source files (if applicable)</li>
+        </ul>
+      </div>
+
+      <aside class="card" aria-labelledby="actions">
+        <h2 id="actions" style="margin-top:0">Actions</h2>
+        <div class="actions" role="navigation" aria-label="Repository actions">
+          <a class="btn" href="#contributing">Contributing</a>
+          <a class="btn ghost" href="#getting-started">Getting Started</a>
+          <a class="btn ghost" href="#issues">Report an Issue</a>
+        </div>
+
+        <div style="margin-top:14px">
+          <h3 style="margin-bottom:6px">Contact</h3>
+          <p class="meta">Open an issue for help or questions — we're happy to assist.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      <span>Ready to share — lightweight, clear, and contribution-friendly.</span>
+    </footer>
+  </main>
+</body>
+</html>
